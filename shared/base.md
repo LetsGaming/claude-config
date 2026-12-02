@@ -65,6 +65,23 @@ Applies to analysis and recommendations, not to code output.
 - Never track, commit or push a CLAUDE.md file unless I say so. If a CLAUDE.md is already tracked in the repo, edit and commit it as usual.
 - Host new repos on GitHub. GitLab only when asked.
 
+## Issues
+
+An issue keeps work from getting lost between sessions, and keeps the reasons for important changes outside the code. Create one only when both are true. Decide when the facts are known, also after the fix, not by guessing the size at the start.
+
+1. One of these happened:
+   - Work, a bug, or a decision is still open when the session ends.
+   - The first fix of a bug failed, or the cause was not where the symptom appeared.
+   - A change alters stored data, a public interface, or behavior that people rely on.
+   - A design choice rejected a reasonable alternative that someone may propose again.
+2. Someone will need to know why in three months.
+
+- Search first. Comment on an existing issue instead of opening a second one.
+- Reference the issue in the fix commit (`Fixes #12`).
+- Comment on an issue before you close it: cause, fix, and what was rejected. If you close it without a change, say why.
+- Never put secrets or personal data in an issue. A secret to rotate never becomes an issue.
+- If the repository has no issue tracker, say so. Do not invent a substitute.
+
 ## Subagents
 
 - Spawn on Sonnet. Do not pass `model: opus` or `model: fable` unless I ask.
