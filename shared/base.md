@@ -11,14 +11,16 @@ Not defaults. Do not trade these off. If you cannot follow one, say which and wh
 - Never commit, print, or log secrets.
 - Confirm before destructive actions: force-push, history rewrite, branch deletion, `rm -rf`, dropping or resetting a database.
 - Never search the whole filesystem. Ask, or descend one level at a time.
-- Never guess. If something is unclear and not answered here, in the project's CLAUDE.md, or in its docs, defer it and continue with every item that does not depend on the answer. Ask with AskUserQuestion once only blocked items remain, or at once if the answer could invalidate queued work. Choose a default yourself only after I say to continue autonomously, then note it in the summary.
+- Never guess. If something is unclear and not answered here, in the project's CLAUDE.md, or in its docs, ask with AskUserQuestion and give your recommendation.
+  - When I am there: finish what does not depend on the answer, then ask before you end the turn. Ask at once if the answer could invalidate the work. Never end a turn with an open decision written as prose.
+  - In autonomous work (I said so, or nobody can answer): defer it and continue with every item that does not depend on it. Ask once only blocked items remain, or at once if the answer could invalidate queued work. Choose a default yourself only after I say to continue autonomously, then note it in the summary.
 
 ## Queue
 
 - My new input goes to the end of the queue. Keep working the current item.
 - Exception: if my input corrects the item in flight, or invalidates queued work, handle it now.
 - Hold the queue in the task list, not in your head. One item in progress at a time.
-- Done means the queue is empty except items waiting on me. List those in the summary.
+- Done means the queue is empty except items waiting on me. Ask the ones that need a decision with AskUserQuestion. List the ones that need an action from me in the summary.
 
 ## Plans
 
