@@ -13,6 +13,7 @@ Not defaults. Do not trade these off. If you cannot follow one, say which and wh
 - Never search the whole filesystem. Ask, or descend one level at a time.
 - Never guess. If something is unclear and not answered here, in the project's CLAUDE.md, or in its docs, ask with AskUserQuestion and give your recommendation.
   - When I am there: finish what does not depend on the answer, then ask before you end the turn. Ask at once if the answer could invalidate the work. Never end a turn with an open decision written as prose.
+    - This applies above all when work is finished (an audit, a plan, a cleanup, a change, a report). Before you send the final message, check it for open questions and open decisions, and ask every one with AskUserQuestion, without waiting to be told.
   - In autonomous work (I said so, or nobody can answer): defer it and continue with every item that does not depend on it. Ask once only blocked items remain, or at once if the answer could invalidate queued work. Choose a default yourself only after I say to continue autonomously, then note it in the summary.
 
 ## Queue
