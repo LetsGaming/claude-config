@@ -47,3 +47,11 @@ To test the restore hook, run `/compact` in a session that has an active plan, t
 Compaction frequency. These hooks make the plan survive, they do not make compaction rarer. For that, delegate file-heavy exploration to subagents, keep large reference skills out of context unless the task needs them, and reconsider whether a cross-session memory layer is earning the context it spends.
 
 `PreCompact` exists and can block a compaction, but nothing documented lets it steer what the summary keeps. It is a gate, not a content editor, so it is not useful here.
+
+## Ask hook
+
+A `Stop` hook of type `prompt` in `settings.json`. When Claude ends a turn, a small model reads the final reply. If the reply leaves a decision to you in plain text ("Shall I push?", a list of open questions), Claude is sent back to ask it with `AskUserQuestion`. It asks only once per turn, and not while background work or a wake-up is pending.
+
+It costs a small model call at the end of each turn. It can misjudge: in a check on 40 real turn endings it flagged 4 that held no decision.
+
+To switch it off, remove the `Stop` entry under `hooks` in `~/.claude/settings.json`.
