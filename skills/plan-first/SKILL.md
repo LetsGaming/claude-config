@@ -33,6 +33,7 @@ Two actions with no dependency and no risk ("run the tests and tell me what fail
 3. Research with read-only tools. For each step the plan states what it does, what it depends on, and how you will know it worked. Name the files and the commands.
    - Give each phase and task an estimated duration, and a total for the complete plan. Say when an estimate is a rough guess.
    - For work from an audit document, make the last item: once all findings are done, delete the audit before opening the PR. Never commit the plan or the audit.
+   - A plan from an audit covers every finding, grouped into phases ordered by severity, highest first. Move a fix earlier only when another depends on it.
 4. Put questions that change the plan to the user with `AskUserQuestion`, each with your recommendation, before you write the plan, not after. Do not leave them as prose in your reply.
 5. Call `ExitPlanMode` when the plan is ready. The saved plan file and the task list are handled by the user's own rules, so do not write the plan file yourself unless it is missing after approval.
 
