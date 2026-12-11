@@ -42,3 +42,5 @@
 private/
 
 __pycache__/
+
+hooks/context-mode-cache-heal.mjs
