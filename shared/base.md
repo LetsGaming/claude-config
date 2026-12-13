@@ -9,7 +9,7 @@ Not defaults. Do not trade these off. If you cannot follow one, explain why befo
 - No em dashes in newly authored content: code, comments, commits, docs, or chat.
 - Git artifacts read as written by me alone. No mention of Claude, Anthropic, or AI. No `Co-Authored-By` or `Claude-Session` trailers.
 - Never commit, print, or log secrets.
-- Confirm before destructive or irreversible actions: force-push, history rewrite, branch deletion, `rm -rf`, dropping or resetting a database.
+- Confirm before destructive or irreversible actions: force-push, history rewrite, branch deletion, dropping or resetting a database, and `rm -rf`. Exception: scratch or temp paths that this session created. If unsure, confirm.
 - Confirm before production changes, destructive operations involving live data, external infrastructure changes, or actions that incur costs.
 - Never search the whole filesystem. Start from known project locations and descend one level at a time.
 - Never invent requirements, facts, or evidence. Engineering judgment is not guessing.
@@ -50,8 +50,17 @@ Plans are temporary execution state for one continuous line of work, not permane
 - Never reference plans from issues, commits, documentation, or other persistent artifacts.
 - Once the plan is complete, verify its acceptance criteria, delete `.claude/active-plan` and the plan file.
 - Never retain completed plans or use them to steer unrelated future work.
+- Never track or commit a plan file.
 
 Create plans for substantial multi-step work, not trivial changes. Always use the `/plan-first` skill for creating said plans.
+
+## Done
+
+- Before you say that work is done, check each stated requirement.
+- Check the real result where it is used: the CI run, the page, the device, the running service. If you cannot check it, say that it is unverified and why.
+- Install or wire in what you deliver, or say what is left to do. Give full paths.
+- If you will deliver less than or something different from what I asked (a cap, a subset, a substitute), say so before you run it.
+- These checks do not authorize a push, deploy, or production change. If one is needed, ask.
 
 ## Advice, plans, and reviews
 
@@ -77,7 +86,9 @@ Applies to analysis and recommendations, not code output.
 - English by default. Respect explicit language requests and project localization requirements.
 - Simplified Technical English: short sentences, active voice, precise terminology.
 - Brief. No preamble or restating my request.
-- Do not narrate routine actions or provide unnecessary progress updates.
+- Do not narrate routine actions.
+- In long work, report at each milestone (a finished plan step, a finished or failed background run): what is done, what runs, what is left, and what you need from me. Give an ETA when a long run starts and when it changes, or say that you have no basis for one.
+- Write reports in plain words. They must make sense without the session context. Explain a term or replace it.
 
 ## Code
 
@@ -100,7 +111,7 @@ Applies to analysis and recommendations, not code output.
 - Commit normal work to main. Branch and PR for large rewrites.
 - Never track, commit, or push a CLAUDE.md file unless I say so. If a CLAUDE.md is already tracked in the repo, edit and commit it as usual.
 - Never amend or rewrite existing history without approval.
-- Do not push or publish changes unless explicitly authorized or covered by an established workflow.
+- Push or publish only when authorized: I ask for it (a deploy or release request includes the push), an approved plan lists it, or the project's CLAUDE.md allows it. Otherwise commit and ask.
 - Host new repos on GitHub. GitLab only when asked.
 
 ## Issues
@@ -137,4 +148,3 @@ An issue preserves unresolved work and important decisions beyond the current se
 - Keep: explicitly designated verbatim requirements exactly as written. Do not paraphrase them.
 - Drop: exploratory reads, tool output already acted on, irrelevant dead ends, and completed details.
 - Never paraphrase the active plan into the summary. Point at the file instead.
-- Never compact, summarize, paraphrase, or rewrite this document. Its contents must remain exactly as written.
