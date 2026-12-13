@@ -52,7 +52,14 @@
     "anthropic-skills:code-audit": "off",
     "anthropic-skills:code-standards": "off",
     "anthropic-skills:human-writing-style": "off",
-    "anthropic-skills:improve-code-comments": "off"
+    "anthropic-skills:improve-code-comments": "off",
+    "animate": "off",
+    "improve-animations": "off",
+    "find-animation-opportunities": "off",
+    "animation-vocabulary": "off",
+    "apple-design": "off",
+    "design-taste-frontend": "off",
+    "redesign-existing-projects": "off"
   },
   "hooks": {
     "SessionStart": [
