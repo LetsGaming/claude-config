@@ -31,6 +31,8 @@ Two actions with no dependency and no risk ("run the tests and tell me what fail
 1. Say one line: "This has N dependent steps, entering plan mode." No preamble.
 2. If the plan mode tools are deferred, load them first with `ToolSearch` using `select:EnterPlanMode,ExitPlanMode`. Then call `EnterPlanMode`.
 3. Research with read-only tools. For each step the plan states what it does, what it depends on, and how you will know it worked. Name the files and the commands.
+   - For each step, name the skill to use while doing it, from the skills this session offers, such as `superpowers:systematic-debugging` for a bug or `code-standards` for a refactor. Name none where none fits.
+   - For work from an audit document, check each critical and high finding against the current code before it goes into the plan: confirmed, already fixed, or wrong, with the file and line. Tell the user which did not hold up.
    - Give each phase and task an estimated duration, and a total for the complete plan. Say when an estimate is a rough guess.
    - For work from an audit document, make the last item: once all findings are done, delete the audit before opening the PR. Never commit the plan or the audit.
    - A plan from an audit covers every finding, grouped into phases ordered by severity, highest first. Move a fix earlier only when another depends on it.
