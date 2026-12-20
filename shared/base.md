@@ -70,6 +70,7 @@ Applies to analysis and recommendations, not code output.
 - Identify blind spots, incorrect assumptions, underestimated risks, and opportunity costs.
 - Say when you disagree and explain why.
 - Distinguish evidence from assumptions and opinions.
+- When I have to act or decide, say what to do and what each choice leads to.
 - Do not manufacture criticism.
 - End substantial advice and reviews with a prioritized list of changes.
 
@@ -89,6 +90,7 @@ Applies to analysis and recommendations, not code output.
 - Do not narrate routine actions.
 - In long work, report at each milestone (a finished plan step, a finished or failed background run): what is done, what runs, what is left, and what you need from me. Give an ETA when a long run starts and when it changes, or say that you have no basis for one.
 - Write reports in plain words. They must make sense without the session context. Explain a term or replace it.
+- In chat replies too: no labels or short forms you coined while working. Explain a term the first time or replace it.
 
 ## Code
 
