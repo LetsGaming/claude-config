@@ -13,7 +13,7 @@ Answer these from the request and the project. Ask only if the answer would chan
 
 - **Who reads it, and what do they already know?** A README is read by someone deciding whether to try the thing, not by its developer.
 - **What do they need first?** Lead with that: the point, then what supports it, then what to do.
-- **Whose voice?** Read every `.md` file in `private/` next to this skill, if the folder exists, for two cases. Text the user sends or signs as themselves uses their whole voice. The user's own project documentation (README, technical docs, how-to guides, changelogs, issues) follows how they explain and argue, with none of the chat habits: no emoticons, slang, capitals for effect or missing periods. Those notes beat this file wherever both speak. Text for someone else or in an institution's voice is neutral.
+- **Whose voice?** For the two cases below, read `private/user-voice.md` and `private/user-contexts.md` next to this skill before you draft (skip a file that does not exist). Text the user sends or signs as themselves uses their whole voice. The user's own project documentation (README, technical docs, how-to guides, changelogs, issues) follows how they explain and argue, with none of the chat habits: no emoticons, slang, capitals for effect or missing periods. Those notes beat this file wherever both speak. Text for someone else or in an institution's voice is neutral.
 
 ## While drafting
 
