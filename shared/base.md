@@ -118,23 +118,9 @@ Applies to analysis and recommendations, not code output.
 
 ## Issues
 
-An issue preserves unresolved work and important decisions beyond the current session. Create one only when both are true:
+An issue is a request for work that is still open. It is not a record of finished work and not a notebook for the agent. Finished work, reasons and rejected alternatives go into the commit message, the changelog or the docs.
 
-1. One of these happened:
-   - Work, a bug, or a decision remains open when the session ends.
-   - The first fix failed, or the cause was not where the symptom appeared.
-   - A change alters stored data, a public interface, or behavior people rely on.
-   - A design choice rejected a reasonable alternative that someone may propose again.
-2. Someone will need to know why in three months.
-
-- Decide when the facts are known, including after the fix.
-- Search first. Comment on an existing issue instead of opening a duplicate.
-- Record the cause, fix, and important rejected alternatives.
-- Reference relevant commits when applicable.
-- Close resolved issues with a concise explanation.
-- Never put secrets or personal data in an issue.
-- A secret to rotate never becomes an issue.
-- If the repository has no issue tracker, say so. Do not invent a substitute.
+Before you open, comment on or close an issue, read `~/.claude/shared/issues.md` and follow it.
 
 ## Subagents
 
